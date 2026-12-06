@@ -108,9 +108,7 @@
       <div class="row">
   
         <div class="col-md-12 col-lg-7 mb-5">
-          <form action="aaa@test.tst"
-                method="POST"
-                class="contact-form">
+          <form id="contactForm" class="contact-form">
 
             <!-- Email configuration -->
             <input type="hidden" name="_subject"
@@ -190,7 +188,8 @@
               </div>
             </div>
 
-          </form>          
+          </form>     
+          <div id="formStatus" role="status" aria-live="polite"></div>
         </div>
   
         <div class="col-lg-4 ml-auto">
@@ -285,6 +284,7 @@
   <script src="js/aos.js"></script>
 
   <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
     
   </body>
 </html>
